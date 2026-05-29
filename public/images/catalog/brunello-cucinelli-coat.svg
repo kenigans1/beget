@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Brunello Cucinelli cashmere coat editorial photo">
+  <rect width="900" height="1200" fill="#19120b"/>
+  <circle cx="270" cy="230" r="250" fill="#c8a46d" opacity=".24"/>
+  <path d="M246 285 450 214l204 71 72 708H174l72-708Z" fill="#c8a46d"/>
+  <path d="M450 220 346 998h208L450 220Z" fill="#947145" opacity=".82"/>
+  <path d="M300 350 450 520l150-170" fill="none" stroke="#f7e5c2" stroke-width="18" opacity=".58"/>
+  <path d="M250 690h400" stroke="#765735" stroke-width="10" opacity=".5"/>
+  <text x="450" y="1084" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="36">BRUNELLO CUCINELLI</text>
+</svg>

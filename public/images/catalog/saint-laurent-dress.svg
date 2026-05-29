@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Saint Laurent black dress editorial photo">
+  <rect width="900" height="1200" fill="#080808"/>
+  <circle cx="450" cy="230" r="260" fill="#ffffff" opacity=".06"/>
+  <path d="M350 230h200l72 188-88 570H364l-88-570 74-188Z" fill="#111"/>
+  <path d="M350 230 450 530l100-300" fill="#050505"/>
+  <path d="M288 424h324" stroke="#f4f0e6" stroke-width="10" opacity=".55"/>
+  <path d="M402 988h96" stroke="#c9a96a" stroke-width="12" stroke-linecap="round"/>
+  <text x="450" y="1085" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="41">SAINT LAURENT</text>
+</svg>

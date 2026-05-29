@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Goyard travel set editorial photo">
+  <rect width="900" height="1200" fill="#12080b"/>
+  <circle cx="250" cy="260" r="260" fill="#7c1f2f" opacity=".42"/>
+  <rect x="175" y="355" width="550" height="520" rx="42" fill="#35131a"/>
+  <rect x="225" y="270" width="450" height="170" rx="80" fill="none" stroke="#c9a96a" stroke-width="34"/>
+  <path d="M175 520h550M175 710h550" stroke="#f3cf8a" stroke-width="7" opacity=".35"/>
+  <g stroke="#d7b16c" stroke-width="9" opacity=".7">
+    <path d="m215 390 40 40-40 40M295 390l40 40-40 40M375 390l40 40-40 40M455 390l40 40-40 40M535 390l40 40-40 40M615 390l40 40-40 40"/>
+    <path d="m215 580 40 40-40 40M295 580l40 40-40 40M375 580l40 40-40 40M455 580l40 40-40 40M535 580l40 40-40 40M615 580l40 40-40 40"/>
+    <path d="m215 770 40 40-40 40M295 770l40 40-40 40M375 770l40 40-40 40M455 770l40 40-40 40M535 770l40 40-40 40M615 770l40 40-40 40"/>
+  </g>
+  <text x="450" y="1100" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="48">GOYARD</text>
+</svg>

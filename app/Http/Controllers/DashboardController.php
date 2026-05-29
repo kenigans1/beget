@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\View\View;
+
+class DashboardController extends Controller
+{
+    public function __invoke(Request $request): View
+    {
+        $bookings = $request->user()
+            ->bookings()
+            ->with('rentalItem')
+            ->latest('fitting_at')
+            ->get();
+
+        return view('dashboard', [
+            'bookings' => $bookings,
+        ]);
+    }
+}

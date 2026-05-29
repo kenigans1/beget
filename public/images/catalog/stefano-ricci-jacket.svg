@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Stefano Ricci evening jacket editorial photo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#152844"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" x2="1">
+      <stop stop-color="#0d1626"/>
+      <stop offset=".5" stop-color="#24395b"/>
+      <stop offset="1" stop-color="#080c13"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <ellipse cx="610" cy="220" rx="250" ry="210" fill="#c9a96a" opacity=".18"/>
+  <path d="M255 300 440 226l205 74 80 690H178l77-690Z" fill="url(#silk)"/>
+  <path d="M438 235 330 994h246L438 235Z" fill="#070b12"/>
+  <path d="M304 332 442 530 594 332" fill="none" stroke="#d7c49a" stroke-width="16" opacity=".9"/>
+  <path d="M345 710c80-42 158-42 236 0" stroke="#d7c49a" stroke-width="10" fill="none" opacity=".45"/>
+  <text x="450" y="1084" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="40">STEFANO RICCI</text>
+</svg>

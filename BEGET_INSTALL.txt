@@ -1,0 +1,45 @@
+MAISON RENT — установка на Beget
+================================
+
+1. Загрузите ВСЁ содержимое этой папки в корень сайта на Beget
+   (папка из панели «Сайты» → «Директория», например batrwipm.beget.tech/).
+
+2. По SSH (или «Терминал» в панели):
+
+   export PATH=/usr/local/php/cgi/8.3/bin/:$PATH
+   cd ~/ИМЯ_ПАПКИ_САЙТА
+
+   rm -rf public_html
+   ln -s public public_html
+
+   chmod -R 775 storage bootstrap/cache
+   chmod 664 database/database.sqlite
+
+   php artisan config:clear
+   php artisan config:cache
+   php artisan route:cache
+   php artisan view:cache
+
+   Важно: не загружайте bootstrap/cache/config.php с компьютера!
+
+   Или одной командой:
+   bash beget-after-upload.sh
+
+3. В панели Beget:
+   - PHP 8.3 или 8.4
+   - SSL (Let's Encrypt) для домена
+   - APP_URL в .env уже: https://batrwipm.beget.tech
+
+4. Откройте сайт в браузере.
+
+Админ (уже в базе после сида на ПК):
+   Email:    admin@maison-rent.test
+   Пароль:   admin12345
+
+Если база пустая на сервере:
+   php artisan migrate --force
+   php artisan db:seed --force
+
+MySQL: отредактируйте .env (см. комментарии в файле), затем migrate + seed.
+
+Не загружайте повторно: node_modules, .git, ваш локальный .env

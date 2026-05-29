@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Louis Vuitton blazer editorial photo">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#1b1711"/>
+      <stop offset="1" stop-color="#090807"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" x2="1">
+      <stop stop-color="#151515"/>
+      <stop offset=".55" stop-color="#2b241a"/>
+      <stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="700" cy="180" r="230" fill="#b89b5e" opacity=".22"/>
+  <path d="M282 292 436 232l176 60 92 690H188l94-690Z" fill="url(#cloth)"/>
+  <path d="M434 236 356 980h180L436 236Z" fill="#0c0c0c" opacity=".92"/>
+  <path d="M304 324 438 498 584 324" fill="none" stroke="#c8aa68" stroke-width="18" stroke-linecap="round"/>
+  <path d="M270 986h356" stroke="#d5ba79" stroke-width="12" opacity=".65"/>
+  <g fill="#c8aa68" opacity=".75">
+    <circle cx="402" cy="568" r="13"/>
+    <circle cx="494" cy="568" r="13"/>
+    <circle cx="402" cy="646" r="13"/>
+    <circle cx="494" cy="646" r="13"/>
+  </g>
+  <text x="450" y="1100" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="42">LOUIS VUITTON</text>
+</svg>

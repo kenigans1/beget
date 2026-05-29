@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Tom Ford velvet suit editorial photo">
+  <rect width="900" height="1200" fill="#051210"/>
+  <circle cx="670" cy="210" r="250" fill="#0b4a3f" opacity=".55"/>
+  <path d="M255 300 444 220l198 80 84 690H174l81-690Z" fill="#0b4a3f"/>
+  <path d="M444 225 326 990h238L444 225Z" fill="#030b0a"/>
+  <path d="M306 340 444 510 590 340" fill="none" stroke="#c9a96a" stroke-width="17"/>
+  <path d="M378 590h132M382 660h126" stroke="#e7d6b0" stroke-width="11" opacity=".55"/>
+  <text x="450" y="1084" text-anchor="middle" fill="#f6ecd7" font-family="Georgia, serif" font-size="46">TOM FORD</text>
+</svg>
