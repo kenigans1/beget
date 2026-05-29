@@ -54,8 +54,8 @@ foreach ($rel in @(
     if (Test-Path $src) { Copy-Item $src (Join-Path $Out $rel) -Force }
 }
 
-Copy-Item (Join-Path $Root ".env.beget") (Join-Path $Out ".env") -Force
-Copy-Item (Join-Path $Root ".env.beget") (Join-Path $Out ".env.example") -Force
+Copy-Item (Join-Path $Root ".env.beget.example") (Join-Path $Out ".env") -Force
+Copy-Item (Join-Path $Root ".env.beget.example") (Join-Path $Out ".env.example") -Force
 Copy-Item (Join-Path $Root "BEGET_INSTALL.txt") (Join-Path $Out "BEGET_INSTALL.txt") -Force
 Copy-Item (Join-Path $Root "scripts\beget-after-upload.sh") (Join-Path $Out "beget-after-upload.sh") -Force
 
